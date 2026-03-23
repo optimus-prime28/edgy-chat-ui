@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-edgy-bg: #0d0d10;
+  --color-edgy-card: #15151a;
+  --color-edgy-border: #23252a;
+  --color-edgy-text: #e2e4e9;
+  --color-edgy-dim: #8b909c;
+  --color-edgy-brand: #4651a5;
+  --color-edgy-brand-dim: #262c5c;
+  --color-edgy-human: #24252a;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-edgy-bg);
+    color: var(--color-edgy-text);
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom Scrollbar for the chat */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-edgy-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-edgy-dim);
+}
